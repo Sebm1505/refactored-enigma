@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Test Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/FULL/PATH/TO/telegram-test-bot
+ExecStart=/FULL/PATH/TO/telegram-test-bot/bot.sh run
+Restart=always
+RestartSec=5
+User=YOUR_LINUX_USERNAME
+
+[Install]
+WantedBy=multi-user.target

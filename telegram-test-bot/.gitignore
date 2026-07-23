@@ -1,0 +1,5 @@
+config.env
+data/*.db
+data/*.db-*
+exports/*.csv
+logs/*
